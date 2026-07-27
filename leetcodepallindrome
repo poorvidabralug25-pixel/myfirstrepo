@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main(){
+    int num=121;
+    int ori=num;
+    int digi;
+    int rev=0;
+    while(num>0){
+        digi=num%10;
+        rev=10*rev+digi;
+        num=num/10;
+    }
+    if (ori==rev) printf("true");
+    else printf("false");
+    return 0;
+}
